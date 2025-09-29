@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>login</title>
+    </head>
+    <body bgcolor="yellow">
+        <center>
+            <form action="/login/" method="post">
+                {%csrf_token%}
+                enter user name:<input type="text" name="un"><br>
+                enter password:<input type="text" name="passwd"><br>
+                <input type="submit" value="login">
+            </form>
+        </center>
+    </body>
+</html>

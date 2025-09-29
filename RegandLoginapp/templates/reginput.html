@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <title>register</title>
+    </head>
+    <body bgcolor="yellow">
+        <center>
+            <form action="/register/" method="post">
+                {%csrf_token%}
+                enter first name:<input type="text" name="t1"><br>
+                enter last name:<input type="text" name="t2"><br>
+                enter user name:<input type="text" name="t3"><br>
+                enter password:<input type="password" name="t4"><br>
+                <input type="submit" value="register">
+            </form>
+        </center>
+
+    </body>
+</html>
